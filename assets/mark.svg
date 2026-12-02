@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="t d">
+<title id="t">Go JSON Decoder Lab</title><desc id="d">Abstract project mark with a local data path and accent nodes.</desc>
+<rect x="1" y="1" width="238" height="118" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<path d="M34 34h54v18H34zM34 68h54v18H34z" fill="#22C55E"/>
+<path d="M104 43h38l14 18h42M104 77h38l14-18" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="198" cy="61" r="8" fill="#22C55E"/>
+</svg>
